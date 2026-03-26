@@ -1,0 +1,77 @@
+{
+  "datasets": [
+    {
+      "key": "DoubleMuon_Run2016H",
+      "primary_dataset": "DoubleMuon",
+      "year": "2016",
+      "data_tier": "NANOAOD",
+      "dataset_type": "data",
+      "dataset": "/DoubleMuon/Run2016H-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD",
+      "record_id": 30555,
+      "source": "https://opendata.cern.ch/record/30555",
+      "aliases": [
+        "DoubleMuon",
+        "DoubleMuon_2016",
+        "DoubleMuon_Run2016",
+        "Zmumu"
+      ],
+      "collections": [
+        "Muon",
+        "Jet",
+        "MET",
+        "HLT"
+      ],
+      "files": [
+        "root://eospublic.cern.ch//eos/opendata/cms/Run2016H/DoubleMuon/NANOAOD/UL2016_MiniAODv2_NanoAODv9-v1/2510000/127C2975-1B1C-A046-AABF-62B77E757A86.root"
+      ],
+      "notes": "Starter reference entry based on the CMS NanoAOD getting-started guide."
+    },
+    {
+      "key": "DoubleMuonLowMass_Run2016H",
+      "primary_dataset": "DoubleMuonLowMass",
+      "year": "2016",
+      "data_tier": "NANOAOD",
+      "dataset_type": "data",
+      "dataset": "/DoubleMuonLowMass/Run2016H-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD",
+      "record_id": 30556,
+      "source": "https://opendata.cern.ch/record/30556",
+      "aliases": [
+        "DoubleMuonLowMass",
+        "DoubleMuonLowMass_2016"
+      ],
+      "collections": [
+        "Muon",
+        "Jet",
+        "MET",
+        "HLT"
+      ],
+      "files": [],
+      "notes": "Metadata-only starter entry. Extend with additional file URLs as the CMS catalog grows."
+    },
+    {
+      "key": "TTJets_UL16",
+      "primary_dataset": "TTJets",
+      "year": "2016",
+      "data_tier": "NANOAODSIM",
+      "dataset_type": "mc",
+      "dataset": "/TTJets_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODv9-106X_mcRun2_asymptotic_v17-v1/NANOAODSIM",
+      "record_id": 67733,
+      "source": "https://opendata.cern.ch/record/67733",
+      "aliases": [
+        "TTJets",
+        "TTbar",
+        "TTJets_2016",
+        "TTbar_2016"
+      ],
+      "collections": [
+        "Muon",
+        "Electron",
+        "Jet",
+        "MET",
+        "GenPart"
+      ],
+      "files": [],
+      "notes": "Metadata-only starter entry for ttbar-like workflows."
+    }
+  ]
+}

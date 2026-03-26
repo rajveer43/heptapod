@@ -35,13 +35,14 @@ The design and philosophy of HEPTAPOD are described in detail in the accompanyin
 - **Structured error handling and recovery** for long-running or branching executions
 - **LLM-compatible intermediate data formats** for inspection, validation, and debugging
 - **MCP server support** for exposing tools to Claude Code, Claude Desktop, OpenAI Codex, and other MCP clients
-
 ---
 
 ## Directory Structure
 
 ```bash
 heptapod/
+├── docs/                        # Design notes and architecture proposals
+│   └── proposals/               # CMS extension plan and future design docs
 ├── tools/                       # Physics tools for event generation and analysis
 │   ├── feynrules/               # FeynRules → UFO model generation
 │   ├── mg5/                     # MadGraph parton-level event generation
@@ -50,12 +51,19 @@ heptapod/
 │   ├── analysis/                # Data conversion and kinematics tools
 │   ├── pdg/                     # PDG database queries (masses, widths, branching fractions)
 │   ├── inspire/                 # INSPIRE HEP literature search, citations, BibTeX
-│   └── units/                   # Natural units and metric prefix conversions
+│   ├── units/                   # Natural units and metric prefix conversions
+│   └── cms/                     # Planned CMS tool namespace
+├── workflows/                   # Planned reusable analysis workflow logic
+│   └── cms/                     # CMS data, selection, ML, and stats workflows
+├── configs/                     # Planned analysis configs and templates
+│   └── cms/                     # CMS datasets, eras, working points, and model configs
+├── orchestrator/                # Planned orchestration layer for CMS workflows
 ├── llm/                         # LLM utilities and Ollama integration
 │   ├── utils.py                 # Helper functions (get_ollama, etc.)
 │   └── test_ollama_*.py         # Ollama integration tests
 ├── examples/                    # Example workflows and demos
 │   ├── mcp/                     # MCP server scripts and documentation
+│   ├── cms/                     # Planned CMS walkthroughs and demos
 │   ├── hep_bsm_demo.py          # Main demo application
 │   └── todos/                   # Example task lists
 ├── prompts/                     # System prompts for agent orchestration
@@ -63,6 +71,9 @@ heptapod/
 ├── test_runner.py               # Master test runner
 └── requirements.txt             # Python dependencies
 ```
+
+For the CMS-specific proposal and rationale, see
+[`docs/proposals/cms_tooling_layout.md`](docs/proposals/cms_tooling_layout.md).
 
 ---
 
